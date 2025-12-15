@@ -4,4 +4,4 @@ sudo subscription-manager repos \
 
 sudo subscription-manager release --set=9.6
 
-sudo dnf install -y microshift 
+sudo dnf install -y microshift openshift-clients
